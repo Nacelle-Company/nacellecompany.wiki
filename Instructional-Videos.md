@@ -1,4 +1,4 @@
-Welcome to the nacellecompany wiki! Instructional videos:
+Instructional videos:
 
 * **[Press Change Title Size](https://streamja.com/016a)**
 
