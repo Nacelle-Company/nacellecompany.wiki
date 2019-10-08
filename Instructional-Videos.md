@@ -2,3 +2,4 @@
 
 * **[Change Slide Link](https://streamja.com/mO3j)**
 
+* **[Clear Formatting in Text Editor](https://streamja.com/n1wO)**
