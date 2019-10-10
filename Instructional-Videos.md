@@ -6,6 +6,8 @@
 
 * **[Slide Link: change](https://streamja.com/mO3j)**
 
+* **[Settings: change slide speed](https://streamja.com/2n5k)**
+
 # Press
 
 * **[Title: change size](https://streamja.com/016a)**
