@@ -6,14 +6,8 @@
 
 * **[Slide Link: change](https://streamja.com/mO3j)**
 
-* **[Settings: change slide speed](https://streamja.com/2n5k)**
+* **[Settings: change slide speed](https://streamja.com/6anV)**
 
-![Alt text](https://i.ibb.co/tJLjVRR/image-from-rawpixel-id-473958-jpeg.jpg)
-
-[![IMAGE ALT TEXT HERE](https://i.ibb.co/8D9bQGn/Screen-Shot-2019-10-09-at-6-31-22-PM.png)](https://streamja.com/2n5k)
-
-
-https://i.ibb.co/3sQ9VD8/Screen-Shot-2019-10-09-at-6-31-34-PM.png
 
 # Press
 
