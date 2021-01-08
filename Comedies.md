@@ -1,3 +1,5 @@
+> _Just some basic editing tips. Nothing too crazy. You guys rock!!!_
+
 ## Draft Comedies
 
 As a general rule of thumb if you add a draft comedy, don't add any Talent, Producers, Directors or Writers until you publish the comedy. For SEO reasons we don't want to create the aforementioned pages if they wont show any content. 
