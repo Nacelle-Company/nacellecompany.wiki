@@ -3,7 +3,6 @@
 _Quick Info:_
 
 * _**command + click** the below links to open them in a new window._
-* _My computer fan is going crazy on some of them. lol sorry :)_
 
 ## Mass Editing the Catalog
 
