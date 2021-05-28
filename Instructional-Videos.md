@@ -1,3 +1,9 @@
+# Promotion Page Workflow
+
+* **[Create Mailchimp Form](https://streamja.com/MyrKv)**
+
+* **[Duplicate Page & Add Form](https://streamja.com/moMEV)**
+
 # Home Slider
 
 * **[Featured image: replace](https://streamja.com/qq7y)**
