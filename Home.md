@@ -1,5 +1,4 @@
-# Welcome to the nacelle company/comedy dynamics wiki!
-
+# Welcome to Nacelle's WiKi!
 _Quick Info:_
 
 * _**command + click** the below links to open them in a new window._
