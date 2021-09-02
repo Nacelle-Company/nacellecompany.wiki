@@ -10,3 +10,9 @@ _Quick Info:_
 ### 2. [Bulk editing](https://streamja.com/P3r75)
 
 ### 3. [Sorting comedies](https://streamja.com/V36zZ)
+
+## Wonder Template Edits
+
+### 1. [Image & Text: Image sizing](https://streamja.com/aX2Kd)
+
+### 2. [Centered Banner: Section height & image emphasis](https://streamja.com/qaRK1)
